@@ -1,5 +1,5 @@
 = bitcoin
-port:8332
+port:8332 \r\n
 rpcport：8332
 url: https://bitcoin.org
 
