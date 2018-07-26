@@ -1,20 +1,37 @@
-= btc
-bitcoind -datadir=/.chaindatas/.bitcoin -conf=/.chaindatas/.bitcoin/bitcoin.conf  -port=8332 -prune=1000
-https://bitcoin.org
+#bitcoin
+#port:8332
+#rpotport：8332
+#https://bitcoin.org
+bitcoind  -conf=/.chaindatas/.bitcoin/bitcoin.conf -datadir=/.chaindatas/.bitcoin  -prune=10000
 
-= bch
-bitcoind -datadir=/.chaindatas/.bitcoin -conf=/.chaindatas/.bitcoin/bitcoin.conf  -port=8336 -prune=1000
-https://www.bitcoincash.org
+#bch
+#port:8336
+#rpcport:8332
+#https://www.bitcoincash.org
+/home/deploy/coins/BUcash-1.3.0.1/bin/bitcoind -port=8336 -conf=/.chaindatas/.bch/bitcoin.conf -datadir=/.chaindatas/.bch -prune=1000
 
-= ltc
-litecoind -datadir=/.chaindatas/.litecoin -conf=/.chaindatas/.litecoin/litecoind.conf -por=8334
-https://litecoin.org/
+#litecoin
+#port: 8337
+#rpcport:8332
+#https://litecoin.org/
+litecoind  -port=8337 -conf=/.chaindatas/.litecoin/litecoind.conf -datadir=/.chaindatas/.litecoin
 
-= eth
+#usdt
+#port:8338
+#rpcport:8332
+/home/deploy/coins/omnicore/src/omnicored -port=8338 -datadir=/.chaindatas/.omnicoin -conf=/.chaindatas/.omnicoin/omnicoin.conf
+
+#eth
+#port:30303
+#rpcport:8545
+#https://www.ethereum.org/
 geth --datadir=/.chaindatas/.eth --verbosity 4 --rpc --light --rpcaddr=0.0.0.0 --rpcport=8545 --rpcapi eth,personal,net,web3,db
-https://www.ethereum.org/
 
-= etc
-./gceth --datadir=/.chaindatas/.etc --verbosity 4 --rpc --fast --rpcaddr=0.0.0.0 --rpcport=8546 --rpcapi eth,personal,net,web3,db --port 30304
-https://ethereumclassic.org/
+#etc
+#port:30304
+#rpcport:8545
+#https://ethereumclassic.org/
+/home/deploy/coins/gceth --datadir=/.chaindatas/.etc --verbosity 4 --rpc --fast --rpcaddr=0.0.0.0 --rpcport=8545 --rpcapi eth,personal,net,web3,db --port 30304  
+
+
 
