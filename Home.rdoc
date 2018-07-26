@@ -1,5 +1,5 @@
 = btc
-bitcoind -datadir=/.chaindatas/.bitcoin -conf=/.chaindatas/.bitcoin/bitcoin.conf  -prune=1000 
+bitcoind -datadir=/.chaindatas/.bitcoin -conf=/.chaindatas/.bitcoin/bitcoin.conf  -prune=1000
 https://bitcoin.org
 
 = bch
