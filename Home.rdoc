@@ -1,9 +1,9 @@
 = bitcoin
-== port:8332
-== rpcport：8332
-== url: https://bitcoin.org
+port:8332
+rpcport：8332
+url: https://bitcoin.org
 
-== bitcoind  -conf=/.chaindatas/.bitcoin/bitcoin.conf -datadir=/.chaindatas/.bitcoin  -prune=10000
+bitcoind  -conf=/.chaindatas/.bitcoin/bitcoin.conf -datadir=/.chaindatas/.bitcoin  -prune=10000
 
 
 = bch
