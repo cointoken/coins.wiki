@@ -1,12 +1,13 @@
 = btc
-bitcoind -datadir=/.chaindatas/.bitcoin -conf=/.chaindatas/.bitcoin/bitcoin.conf  -prune=1000
+bitcoind -datadir=/.chaindatas/.bitcoin -conf=/.chaindatas/.bitcoin/bitcoin.conf  -port=8332 -prune=1000
 https://bitcoin.org
 
 = bch
+bitcoind -datadir=/.chaindatas/.bitcoin -conf=/.chaindatas/.bitcoin/bitcoin.conf  -port=8336 -prune=1000
 https://www.bitcoincash.org
 
 = ltc
-litecoind -datadir=/.chaindatas/.litecoin -conf=/.chaindatas/.litecoin/litecoind.conf
+litecoind -datadir=/.chaindatas/.litecoin -conf=/.chaindatas/.litecoin/litecoind.conf -por=8334
 https://litecoin.org/
 
 = eth
