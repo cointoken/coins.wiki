@@ -1,0 +1,19 @@
+btc
+bitcoind -datadir=/.chaindatas/.bitcoin -conf=/.chaindatas/.bitcoin/bitcoin.conf  -prune=1000 
+https://bitcoin.org
+
+bch
+https://www.bitcoincash.org
+
+ltc
+litecoind -datadir=/.chaindatas/.litecoin -conf=/.chaindatas/.litecoin/litecoind.conf
+https://litecoin.org/
+
+eth
+geth --datadir=/.chaindatas/.eth --verbosity 4 --rpc --light --rpcaddr=0.0.0.0 --rpcport=8545 --rpcapi eth,personal,net,web3,db
+https://www.ethereum.org/
+
+etc
+./gceth --datadir=/.chaindatas/.etc --verbosity 4 --rpc --fast --rpcaddr=0.0.0.0 --rpcport=8546 --rpcapi eth,personal,net,web3,db --port 30304
+https://ethereumclassic.org/
+
